@@ -3,7 +3,7 @@ module nf
 go 1.27.1
 
 require (
-	github.com/crgimenes/minigui v0.1.15
+	github.com/crgimenes/minigui v0.1.16
 	github.com/hajimehoshi/ebiten/v2 v2.10.6
 )
 
