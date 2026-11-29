@@ -3,7 +3,7 @@ module nf
 go 1.27.1
 
 require (
-	github.com/crgimenes/minigui v0.1.16
+	github.com/crgimenes/minigui v0.1.17
 	github.com/hajimehoshi/ebiten/v2 v2.10.6
 )
 
@@ -13,7 +13,7 @@ require (
 	github.com/ebitengine/hideconsole v1.0.0 // indirect
 	github.com/ebitengine/purego v0.11.3 // indirect
 	github.com/go-text/typesetting v0.3.5 // indirect
-	github.com/srwiley/rasterx v0.0.0-20220730225603-2ab79fcdd4ef // indirect
+	github.com/srwiley/rasterx v0.0.0-20261128054241-78f2104be592 // indirect
 	golang.org/x/image v0.48.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
 	golang.org/x/sys v0.50.0 // indirect
