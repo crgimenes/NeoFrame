@@ -3,12 +3,12 @@ module nf
 go 1.27.5
 
 require (
-	github.com/crgimenes/minigui v0.1.17
+	github.com/crgimenes/minigui v0.1.20
 	github.com/hajimehoshi/ebiten/v2 v2.10.7
 )
 
 require (
-	github.com/crgimenes/native v0.1.18 // indirect
+	github.com/crgimenes/native v0.1.19 // indirect
 	github.com/ebitengine/gomobile v0.0.0-20260820040257-d11f821a26a6 // indirect
 	github.com/ebitengine/hideconsole v1.0.0 // indirect
 	github.com/ebitengine/purego v0.11.3 // indirect
